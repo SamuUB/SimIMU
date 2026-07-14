@@ -1,28 +1,24 @@
 # SimIMU
 
-## Overview
+SimIMU is a C++ project focused on the simulation and processing of Inertial Measurement Unit (IMU) data.
 
-SimIMU is a C++ project that simulates an Inertial Measurement Unit (IMU) using Webots.
+The project uses Webots to simulate an IMU during development and is designed so that the simulated sensor can later be replaced by a real IMU connected to a Raspberry Pi 5 without changing the rest of the application.
 
-The main objective is to develop and validate orientation estimation algorithms before deploying them on a Raspberry Pi 5 connected to a physical IMU.
+## Goals
 
-## Main Features
-
-- Webots-based IMU simulation
-- Object-oriented architecture
-- Hardware abstraction layer
-- Complementary filter
-- CSV data logging
-- Future support for physical IMUs (BMI270, MPU6050, etc.)
+- Develop orientation estimation algorithms.
+- Test algorithms without physical hardware.
+- Maintain a hardware-independent architecture.
+- Log sensor data for analysis.
+- Support future integration with real IMUs.
 
 ## Technologies
 
 - C++20
 - Webots
 - Visual Studio 2022
-- Git
-- GitHub
+- Git & GitHub
 
-## Project Status
+## Status
 
-🚧 Under development.
+🚧 Early development
